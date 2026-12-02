@@ -1,0 +1,47 @@
+{
+    "ButtonReward": {
+        "checkpoints": [
+            {
+                "steps": 7124688,
+                "file_path": "results\\button_run_1\\ButtonReward\\ButtonReward-7124688.onnx",
+                "reward": -1.154242400453363,
+                "creation_time": 1744651082.009928,
+                "auxillary_file_paths": [
+                    "results\\button_run_1\\ButtonReward\\ButtonReward-7124688.pt"
+                ]
+            },
+            {
+                "steps": 7378543,
+                "file_path": "results\\button_run_1\\ButtonReward\\ButtonReward-7378543.onnx",
+                "reward": -1.1586847133246292,
+                "creation_time": 1744667641.2248833,
+                "auxillary_file_paths": [
+                    "results\\button_run_1\\ButtonReward\\ButtonReward-7378543.pt"
+                ]
+            },
+            {
+                "steps": 9893562,
+                "file_path": "results\\button_run_1\\ButtonReward\\ButtonReward-9893562.onnx",
+                "reward": -1.1524211166764768,
+                "creation_time": 1744671301.3126357,
+                "auxillary_file_paths": [
+                    "results\\button_run_1\\ButtonReward\\ButtonReward-9893562.pt"
+                ]
+            }
+        ],
+        "final_checkpoint": {
+            "steps": 9893562,
+            "file_path": "results\\button_run_1\\ButtonReward.onnx",
+            "reward": -1.1524211166764768,
+            "creation_time": 1744671301.3126357,
+            "auxillary_file_paths": [
+                "results\\button_run_1\\ButtonReward\\ButtonReward-9893562.pt"
+            ]
+        }
+    },
+    "metadata": {
+        "stats_format_version": "0.3.0",
+        "mlagents_version": "0.29.0",
+        "torch_version": "1.7.0+cu110"
+    }
+}

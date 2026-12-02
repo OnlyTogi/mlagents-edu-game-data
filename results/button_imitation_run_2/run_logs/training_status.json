@@ -1,0 +1,38 @@
+{
+    "ButtonReward": {
+        "checkpoints": [
+            {
+                "steps": 9999990,
+                "file_path": "results\\button_imitation_run_2\\ButtonReward\\ButtonReward-9999990.onnx",
+                "reward": null,
+                "creation_time": 1745433650.192144,
+                "auxillary_file_paths": [
+                    "results\\button_imitation_run_2\\ButtonReward\\ButtonReward-9999990.pt"
+                ]
+            },
+            {
+                "steps": 10000118,
+                "file_path": "results\\button_imitation_run_2\\ButtonReward\\ButtonReward-10000118.onnx",
+                "reward": null,
+                "creation_time": 1745433650.2832115,
+                "auxillary_file_paths": [
+                    "results\\button_imitation_run_2\\ButtonReward\\ButtonReward-10000118.pt"
+                ]
+            }
+        ],
+        "final_checkpoint": {
+            "steps": 10000118,
+            "file_path": "results\\button_imitation_run_2\\ButtonReward.onnx",
+            "reward": null,
+            "creation_time": 1745433650.2832115,
+            "auxillary_file_paths": [
+                "results\\button_imitation_run_2\\ButtonReward\\ButtonReward-10000118.pt"
+            ]
+        }
+    },
+    "metadata": {
+        "stats_format_version": "0.3.0",
+        "mlagents_version": "0.29.0",
+        "torch_version": "1.7.0+cu110"
+    }
+}

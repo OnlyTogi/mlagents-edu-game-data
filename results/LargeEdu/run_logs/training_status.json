@@ -1,0 +1,29 @@
+{
+    "My Behavior": {
+        "checkpoints": [
+            {
+                "steps": 701788,
+                "file_path": "results\\LargeEdu\\My Behavior\\My Behavior-701788.onnx",
+                "reward": 1.0,
+                "creation_time": 1732894292.052747,
+                "auxillary_file_paths": [
+                    "results\\LargeEdu\\My Behavior\\My Behavior-701788.pt"
+                ]
+            }
+        ],
+        "final_checkpoint": {
+            "steps": 701788,
+            "file_path": "results\\LargeEdu\\My Behavior.onnx",
+            "reward": 1.0,
+            "creation_time": 1732894292.052747,
+            "auxillary_file_paths": [
+                "results\\LargeEdu\\My Behavior\\My Behavior-701788.pt"
+            ]
+        }
+    },
+    "metadata": {
+        "stats_format_version": "0.3.0",
+        "mlagents_version": "0.29.0",
+        "torch_version": "1.7.0+cu110"
+    }
+}
